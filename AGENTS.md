@@ -15,6 +15,7 @@ This repo contains "The Solo Builder's Field Manual": a concise, agent-agnostic 
 - `PRACTICE-LIFECYCLE.md` - how techniques enter and leave guidance.
 - `CAPABILITY-STACK.md` - capability layers, adoption ladder, trust boundaries. Capabilities, never brands or private tool names. The one named tool is the author's own, and the file's evidence statement discloses that.
 - `INCIDENTS.md` - the incident ledger. One entry per real event, with the practices it supports.
+- `practices/candidates/` - practice cards under review, one file per candidate (see `PRACTICE-LIFECYCLE.md`). Not guidance until promoted.
 - `templates/` - fill-in artifacts. `examples/` - a worked slice, and the case study of one product built two ways.
 - `README.md`, `LICENSE` (CC BY 4.0), and this file.
 - `CLAUDE.md` - one line that imports this file, so Claude Code loads it even when another `CLAUDE.md` sits above the repository.

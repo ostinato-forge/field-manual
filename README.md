@@ -32,6 +32,7 @@ Practical engineering with AI coding agents, grounded in evidence. The practices
 | [CAPABILITY-STACK.md](CAPABILITY-STACK.md) | The capabilities a serious build tends to need, an adoption ladder, and trust boundaries. |
 | [templates/](templates) | Product direction, rule ledger, product brief, specification, architecture decision, current plan, work packet, review record, claims proof matrix, practice card, direction close, handoff. |
 | [INCIDENTS.md](INCIDENTS.md) | The incident ledger: real events behind the practices, each with its month and the rule it produced. |
+| [practices/candidates/](practices/candidates) | Practice cards under review. A candidate is a question with structure; it is not guidance until a human promotes it. |
 | [examples/](examples) | A first product slice end to end, and a case study of one product built two ways under one quality bar. |
 | [AGENTS.md](AGENTS.md) | The maintainer contract for editing this repository. |
 
