@@ -26,6 +26,7 @@ Practical engineering with AI coding agents, grounded in evidence. The practices
 | [METHOD.md](METHOD.md) | The method in order: goal, roles, rules, how much process, orient, decide, critique, contract, architecture, plan, build, review, red-team, prove, simplify, UX, release, improve, cost, failure modes, definition of done. |
 | [AGENT-CONTRACT.md](AGENT-CONTRACT.md) | The portable operating contract for an agent. |
 | [PRODUCT-DIRECTOR-MODE.md](PRODUCT-DIRECTOR-MODE.md) | The contract for shaping a product with an agent before specification. |
+| [PRACTITIONER-NOTES.md](PRACTITIONER-NOTES.md) | Techniques the author uses and believes work, each with a prompt in general form. Opinion, kept outside the evidence bar. |
 | [STARTER-CLAUDE-MD.md](STARTER-CLAUDE-MD.md) | A project guide template (`CLAUDE.md` / `AGENTS.md`) with adaptation notes. |
 | [CHECKLISTS.md](CHECKLISTS.md) | Checkpoint checklists for each step of the method. |
 | [PRACTICE-LIFECYCLE.md](PRACTICE-LIFECYCLE.md) | How a new technique earns its way into guidance, and how it leaves. |

@@ -10,6 +10,7 @@ This repo contains "The Solo Builder's Field Manual": a concise, agent-agnostic 
 - `METHOD.md` - the ordered method for the human owner. States steps; links to the manual for the why.
 - `AGENT-CONTRACT.md` - the portable operating contract handed to an agent on a product. Not this file.
 - `PRODUCT-DIRECTOR-MODE.md` - the product-shaping contract.
+- `PRACTITIONER-NOTES.md` - techniques the author uses and believes work, labeled as opinion. Outside the evidence bar. The one named tool is the author's own, and its note discloses that.
 - `STARTER-CLAUDE-MD.md` - project guide template.
 - `CHECKLISTS.md` - checkpoint checklists for the method.
 - `PRACTICE-LIFECYCLE.md` - how techniques enter and leave guidance.
@@ -30,6 +31,7 @@ This repo contains "The Solo Builder's Field Manual": a concise, agent-agnostic 
 - A fill-in artifact: `templates/`. The manual never carries templates.
 - A rule an agent must follow on any project: `AGENT-CONTRACT.md`. A rule for editing this repo: this file.
 - A rule a script can check: a check in `scripts/check_manual.py`, with a unit test that fails without it.
+- A technique the author uses, with no evidence beyond the author's own experience: one note in `PRACTITIONER-NOTES.md`, written in general form with a reusable prompt. No project names and no session quotes.
 - Real project lore, private tool names, personal workflow: nowhere in this repo. Generalize the lesson first or leave it out.
 
 ## Working Principles

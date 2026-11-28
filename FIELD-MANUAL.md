@@ -29,7 +29,7 @@ Every practice in this guide meets at least one of these bars:
 
 Each practice heading in sections 1 to 11 is followed by an evidence line that names the bars the practice meets. A source is cited in the text by its key, such as (S3), and the Sources section says what each one supports. The ledger names the practices each incident supports. An incident with no dated record is tagged `incident (undated)`.
 
-Opinions are labeled as opinions. Preferences are left out. When evidence is thin, that's noted.
+Opinions are labeled as opinions. Preferences are left out. When evidence is thin, that's noted. Techniques the author uses that rest only on the author's own experience are kept apart from the practices, in [PRACTITIONER-NOTES.md](PRACTITIONER-NOTES.md).
 
 Key sources: Anthropic's engineering research and agentic coding studies (~400K sessions analyzed), CodeScene's peer-reviewed code health research (39 production codebases), Simon Willison's Agentic Engineering Patterns guide, Addy Osmani's practitioner workflow documentation, and the author's own production projects, including one whose build record is summarized in [the case study](examples/case-study-two-methods.md). Full references at the end.
 
