@@ -4,7 +4,7 @@ Practical engineering with AI coding agents, grounded in evidence.
 
 ## What This Is
 
-*Version v2.0, 2026-11.*
+*Version v2.1, 2026-11.*
 
 This is a field manual for people who build real products with AI coding agents: a concise set of practices that actually work, drawn from research, practitioner experience, and the author's own projects. It does not cover which buttons to click, and it carries no ceremony for its own sake. The ordered method, the agent contract, and the templates that put these practices to work live beside this file in the same repository.
 
